@@ -13,7 +13,7 @@ export default function Signup() {
       username: userName,
       password: password,
     };
-    const response = await fetch(`${URI}/api/signup`, {
+    const response = await fetch(`/api/signup`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"

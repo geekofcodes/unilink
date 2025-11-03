@@ -17,7 +17,7 @@ export default function Home() {
       username: email,
       password: password,
     };
-    const response = await fetch(`${URI}/api/signin`, {
+    const response = await fetch(`/api/signin`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
